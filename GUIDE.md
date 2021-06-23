@@ -38,6 +38,10 @@ To add your own type you need to edit a script.
 **API**
 You can use simple API requests to access to our service.
 Just send a post request with CSRF-token to {site-adress}/api/sheet.
+Form fields:
+sheet_format: id of sheet format;
+columns: comma separaten columns;
+file: sheet file;
 You will receive a response:
 `{`
     `"status": "{status-code}",`
